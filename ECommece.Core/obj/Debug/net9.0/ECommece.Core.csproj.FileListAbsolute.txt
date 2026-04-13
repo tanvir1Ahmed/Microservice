@@ -1,0 +1,12 @@
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\bin\Debug\net9.0\ECommece.Core.deps.json
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\bin\Debug\net9.0\ECommece.Core.dll
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\bin\Debug\net9.0\ECommece.Core.pdb
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.csproj.AssemblyReference.cache
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.AssemblyInfoInputs.cache
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.AssemblyInfo.cs
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.csproj.CoreCompileInputs.cache
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.dll
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\refint\ECommece.Core.dll
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ECommece.Core.pdb
+E:\Tanvir\Personal\ECommerce.API\ECommece.Core\obj\Debug\net9.0\ref\ECommece.Core.dll

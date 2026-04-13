@@ -1,0 +1,15 @@
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\bin\Debug\net9.0\ECommerce.Infrastructure.deps.json
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\bin\Debug\net9.0\ECommerce.Infrastructure.dll
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\bin\Debug\net9.0\ECommerce.Infrastructure.pdb
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.AssemblyInfoInputs.cache
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.AssemblyInfo.cs
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.dll
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\refint\ECommerce.Infrastructure.dll
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.pdb
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ref\ECommerce.Infrastructure.dll
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\bin\Debug\net9.0\ECommece.Core.dll
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\bin\Debug\net9.0\ECommece.Core.pdb
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerce.Infrastructure.csproj.AssemblyReference.cache
+E:\Tanvir\Personal\ECommerce.API\ECommerce.Infrastructure\obj\Debug\net9.0\ECommerc.B0B31267.Up2Date
